@@ -33,3 +33,9 @@ has been selected to be managed.
 - [ ] Define Data Model for Topic Metadata.
 - [ ] Evaluate different indexing approaches (e.g. full-text, graph, k/v) for storage.
 - [ ] Evaluate method for exposing a query interface (e.g. GraphQL, REST, gRPC, mix)
+
+### Potential Issues
+
+- [ ] Support migration of metadata between topics when topics are recreated,
+    removed and renamed, etc.
+- [ ] Coupe with Kafka Security Model.
